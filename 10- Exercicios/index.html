@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Nacionalidades</h1>
+
+    <h2>Escreva seu país de origem todo em minúsculo.</h2>
+    <input type="text" name="pais" id="pais">
+    <input type="button" value="enviar" onclick="enviarmsg()">
+
+    <div id="principal"></div>
+
+    <script>
+        function enviarmsg() {
+            var nacionalidade = 'brasil'
+            var resposta = window.document.querySelector('input#pais').value.toLowerCase()
+            var princ = window.document.getElementById('principal')
+
+            
+            if (resposta === nacionalidade) {
+                princ.innerHTML = `Como você nasceu no ${resposta} você é <strong>BRASILEIRO!</strong>`
+            } else {
+                princ.innerHTML = `Como você nasceu no ${resposta} então Você <strong> Não é BRASILEIRO!</strong>`
+            }
+
+        }
+    </script>
+</body>
+</html>
