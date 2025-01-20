@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Niel</title>
+    <style>
+        * {
+            padding: 0px;
+            margin: 0px;
+        }
+
+        body {
+            height: 100vh;
+            width: 100vw;
+            background-color: rgb(112, 112, 112);
+            position: relative;
+            overflow-y: hidden;
+            overflow-x: hidden;
+
+        }
+        .cabecalho {
+            width: 100vw;
+            padding: 40px 0px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 1.2em;
+            font-weight: bolder;
+            color: white;
+            border: 2px dashed red;
+            text-align: center;
+            position: absolute;
+        }
+
+        #principal {
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 1.2em;
+            font-weight: bolder;
+        }
+
+        .login {
+            border: 2px solid blue;
+            height: 100vh;
+            
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="cabecalho">
+            <p id="cabeca">Aguardando identificação do usuário...</p>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <div class="login">
+                <input type="text" id="nome" placeholder="Digite seu nome">
+
+                <input type="button" value="Enviar" id="enviar" onclick="enviar()" required>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        function enviar(){
+            var salvando_nome = window.document.getElementById('nome').value
+            var bemvindo = window.document.getElementById('cabeca')
+
+            bemvindo.innerText = `Seja bem vindo(a): ${salvando_nome}`
+        }
+    </script>
+</body>
+</html>
