@@ -52,26 +52,32 @@
 <body>
     <header>
         <div class="cabecalho">
-            <p id="nome">Seja bem vindo</p>
+            <p id="cabeca">Aguardando identificação do usuário...</p>
         </div>
     </header>
 
     <main>
         <section>
             <div class="login">
-                <label id="principal" for="nome">Digite seu nome:  <input type="text" name="nome" id="nome"></label>
-                <input type="button" value="Enviar" id="enviar" onclick="enviar()">
+                <!-- Quando você coloca a função de envio no formulário usando o evento onsubmit, você está dizendo ao formulário antes de ele ser enviado para rodar a função. Isso permite que você tenha controle sobre o envio de dados. Se a função retornar false, o envio do formulário é cancelado. Esse método é amplamente utilizado para validações de formulário. -->
+                <form action="formulario" onsubmit="return enviar()">
+                    <input type="text" id="nome" placeholder="Digite seu nome" required>
+                    <input type="submit" value="Enviar">
+                </form>
             </div>
         </section>
     </main>
 
     <script>
-        function enviar() {
-            var msg = window.document.getElementById('enviar')
+        function enviar(){
+            var salvando_nome = window.document.getElementById('nome').value
+            var bemvindo = window.document.getElementById('cabeca')
 
-            var msg_nome = window.document.getElementById('nome')
-
-            nome.innerHTML = `Seja bem vindo ${msg_nome}`
+            if(salvando_nome.trim() !== "") {
+                bemvindo.innerHTML = `Seha bem vindo(a): ${salvando_nome}`
+            }
+            
+            return false
         }
     </script>
 </body>
