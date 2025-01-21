@@ -20,3 +20,6 @@ function carregar() {
     }
 }
 
+function enviarHora() {
+    var horaInput = window.document.getElementById('hora').value;
+}

@@ -21,6 +21,10 @@ main {
     margin: auto;
 }
 
+div {
+    text-align: center;
+    padding-bottom: 35px;
+}
 footer {
     color: white;
     font-style: italic;
