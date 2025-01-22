@@ -1,0 +1,31 @@
+@charset "UTF-8";
+
+body {
+    background-color: rgba(145, 4, 145, 0.801);
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+header {
+    color: white;
+    text-align: center;
+}
+
+main {
+    background-color: white;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.719);
+    border-radius: 10px;
+    padding: 15px;
+
+    width: 350px;
+    margin: auto;
+}
+
+div {
+    padding-bottom: 35px;
+}
+footer {
+    color: white;
+    font-style: italic;
+    text-align: center;
+}
